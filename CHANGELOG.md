@@ -7,8 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [0.1.0] - 2026-11-30
+
 ### Added
 
 - Initial release.
 
-[unreleased]: https://github.com/heroku/heroku-applink-java/commits/main
+[unreleased]: https://github.com/heroku/heroku-applink-java/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/heroku/heroku-applink-java/releases/tag/v0.1.0
