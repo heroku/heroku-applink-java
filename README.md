@@ -8,7 +8,7 @@ The Heroku AppLink SDK lets Heroku apps find out who invoked them from Salesforc
 <dependency>
   <groupId>com.heroku</groupId>
   <artifactId>heroku-applink</artifactId>
-  <version>0.1.0</version>
+  <version>2.0.0</version>
 </dependency>
 ```
 
